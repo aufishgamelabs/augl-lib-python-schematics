@@ -1,0 +1,31 @@
+{
+    "editor.formatOnSave": true,
+    "[json]": {
+        "editor.formatOnSave": true,
+        "editor.defaultFormatter": "esbenp.prettier-vscode"
+    },
+    "[yaml]": {
+        "editor.formatOnSave": true,
+        "editor.defaultFormatter": "esbenp.prettier-vscode"
+    }, 
+    "[python]": {
+        "editor.formatOnSave": true,
+        "editor.defaultFormatter": "ms-python.black-formatter",
+        "editor.codeActionsOnSave": {
+            "source.organizeImports": "always"
+        },  
+    },
+    "black-formatter.args": [
+        "--line-length",
+        "88",
+    ],
+    "isort.args": [
+        "--settings-file",
+        ".isort.cfg",
+        "--line-length",
+        "88"
+    ],
+    "rewrap.wrappingColumn": 88,
+    "rewrap.autoWrap.enabled": true,
+    "rewrap.reformat": true,
+} 

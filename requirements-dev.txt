@@ -1,0 +1,8 @@
+-r requirements.txt
+-e .
+black
+codespell
+isort
+mypy
+pylint
+types-pyyaml
